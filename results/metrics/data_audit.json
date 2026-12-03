@@ -1,0 +1,301 @@
+{
+  "splits": {
+    "train": {
+      "n": 169567,
+      "by_label": {
+        "0": 91856,
+        "1": 77711
+      },
+      "empty": 0,
+      "missing_labels": 0,
+      "raw_duplicate_excess": 0,
+      "normalized_duplicate_excess": 0,
+      "length": {
+        "0": 1.0,
+        "25": 47.0,
+        "50": 63.0,
+        "75": 81.0,
+        "95": 120.0,
+        "99": 165.0,
+        "100": 255.0
+      },
+      "words": {
+        "0": 1.0,
+        "25": 6.0,
+        "50": 9.0,
+        "75": 11.0,
+        "95": 17.0,
+        "99": 23.0,
+        "100": 62.0
+      },
+      "vocabulary": 59517,
+      "hapax_types": 33505,
+      "tokens": 1556770,
+      "oov_tokens": 0,
+      "all_oov_nonempty": 0,
+      "has_digit": 20920,
+      "has_upper": 167046,
+      "has_punctuation": 97489,
+      "has_nonascii": 7983,
+      "has_control": 72,
+      "has_url": 1055,
+      "has_email": 29,
+      "bert_length": {
+        "0": 3.0,
+        "25": 10.0,
+        "50": 13.0,
+        "75": 17.0,
+        "95": 26.0,
+        "99": 39.0,
+        "100": 222.0
+      },
+      "bert_over48": 604,
+      "scibert_length": {
+        "0": 3.0,
+        "25": 10.0,
+        "50": 12.0,
+        "75": 16.0,
+        "95": 25.0,
+        "99": 37.0,
+        "100": 221.0
+      },
+      "scibert_over48": 461
+    },
+    "validation": {
+      "n": 42392,
+      "by_label": {
+        "0": 22965,
+        "1": 19427
+      },
+      "empty": 0,
+      "missing_labels": 0,
+      "raw_duplicate_excess": 0,
+      "normalized_duplicate_excess": 0,
+      "length": {
+        "0": 1.0,
+        "25": 47.0,
+        "50": 63.0,
+        "75": 82.0,
+        "95": 120.0,
+        "99": 163.0,
+        "100": 255.0
+      },
+      "words": {
+        "0": 1.0,
+        "25": 6.0,
+        "50": 9.0,
+        "75": 11.0,
+        "95": 17.0,
+        "99": 23.0,
+        "100": 55.0
+      },
+      "vocabulary": 27449,
+      "hapax_types": 15135,
+      "tokens": 390075,
+      "oov_tokens": 8611,
+      "all_oov_nonempty": 48,
+      "has_digit": 5238,
+      "has_upper": 41721,
+      "has_punctuation": 24242,
+      "has_nonascii": 2005,
+      "has_control": 20,
+      "has_url": 272,
+      "has_email": 9,
+      "bert_length": {
+        "0": 3.0,
+        "25": 10.0,
+        "50": 13.0,
+        "75": 17.0,
+        "95": 26.0,
+        "99": 39.0,
+        "100": 216.0
+      },
+      "bert_over48": 168,
+      "scibert_length": {
+        "0": 3.0,
+        "25": 10.0,
+        "50": 12.0,
+        "75": 16.0,
+        "95": 24.0,
+        "99": 37.0,
+        "100": 216.0
+      },
+      "scibert_over48": 124
+    },
+    "test": {
+      "n": 1000,
+      "by_label": {
+        "1": 432,
+        "0": 568
+      },
+      "empty": 24,
+      "missing_labels": 0,
+      "raw_duplicate_excess": 34,
+      "normalized_duplicate_excess": 37,
+      "length": {
+        "0": 0.0,
+        "25": 39.0,
+        "50": 59.0,
+        "75": 80.0,
+        "95": 118.0,
+        "99": 166.02999999999997,
+        "100": 255.0
+      },
+      "words": {
+        "0": 0.0,
+        "25": 5.75,
+        "50": 8.0,
+        "75": 11.0,
+        "95": 17.0,
+        "99": 22.00999999999999,
+        "100": 25.0
+      },
+      "vocabulary": 3275,
+      "hapax_types": 2183,
+      "tokens": 8430,
+      "oov_tokens": 290,
+      "all_oov_nonempty": 2,
+      "has_digit": 149,
+      "has_upper": 965,
+      "has_punctuation": 527,
+      "has_nonascii": 80,
+      "has_control": 0,
+      "has_url": 3,
+      "has_email": 0,
+      "bert_length": {
+        "0": 2.0,
+        "25": 9.0,
+        "50": 13.0,
+        "75": 17.0,
+        "95": 27.0,
+        "99": 46.01999999999998,
+        "100": 213.0
+      },
+      "bert_over48": 9,
+      "scibert_length": {
+        "0": 2.0,
+        "25": 9.0,
+        "50": 12.0,
+        "75": 16.0,
+        "95": 26.0,
+        "99": 44.00999999999999,
+        "100": 209.0
+      },
+      "scibert_over48": 9
+    },
+    "positive": {
+      "n": 118079,
+      "by_label": {
+        "0": 118079
+      },
+      "empty": 0,
+      "missing_labels": 0,
+      "raw_duplicate_excess": 78,
+      "normalized_duplicate_excess": 267,
+      "length": {
+        "0": 18.0,
+        "25": 49.0,
+        "50": 63.0,
+        "75": 78.0,
+        "95": 104.0,
+        "99": 125.0,
+        "100": 255.0
+      },
+      "words": {
+        "0": 2.0,
+        "25": 7.0,
+        "50": 9.0,
+        "75": 11.0,
+        "95": 14.0,
+        "99": 18.0,
+        "100": 38.0
+      },
+      "vocabulary": 35912,
+      "hapax_types": 18156,
+      "tokens": 1049755,
+      "oov_tokens": 3275,
+      "all_oov_nonempty": 0,
+      "has_digit": 6464,
+      "has_upper": 118009,
+      "has_punctuation": 59935,
+      "has_nonascii": 2074,
+      "has_control": 70,
+      "has_url": 2,
+      "has_email": 1
+    },
+    "negative": {
+      "n": 118079,
+      "by_label": {
+        "1": 118079
+      },
+      "empty": 3756,
+      "missing_labels": 0,
+      "raw_duplicate_excess": 16859,
+      "normalized_duplicate_excess": 17949,
+      "length": {
+        "0": 0.0,
+        "25": 32.0,
+        "50": 57.0,
+        "75": 81.0,
+        "95": 134.0,
+        "99": 181.0,
+        "100": 255.0
+      },
+      "words": {
+        "0": 0.0,
+        "25": 4.0,
+        "50": 8.0,
+        "75": 11.0,
+        "95": 19.0,
+        "99": 26.0,
+        "100": 62.0
+      },
+      "vocabulary": 52550,
+      "hapax_types": 30404,
+      "tokens": 986155,
+      "oov_tokens": 6113,
+      "all_oov_nonempty": 53,
+      "has_digit": 20751,
+      "has_upper": 109469,
+      "has_punctuation": 67123,
+      "has_nonascii": 8319,
+      "has_control": 43,
+      "has_url": 1364,
+      "has_email": 37
+    }
+  },
+  "overlap": {
+    "exact_train": 131,
+    "exact_development": 164,
+    "canonical_train": 155,
+    "near_train": 155,
+    "near_development": 194,
+    "raw_exact_all": 205,
+    "raw_canonical_nonempty": 196
+  },
+  "identity": {
+    "version": "gb18030-group-v1",
+    "seed": 42,
+    "hashes": {
+      "raw/testSet-1000.xlsx": "ea2464769ea1382c2a6076c7cc577e5a00c4533cc1402d9c81d0bf5d37071db1",
+      "raw/positive_trainingSet": "77ecd18f803f61e597f746e52b4498da9e4e397ec680a9c6c9ff0fbf951b0cc0",
+      "raw/negative_trainingSet": "f6fd006e85b5d2fd8dcd3b22834330d5882a5c0f6cbfff68f5f13e6302516fb5",
+      "references/w2vexp.pdf": "06abfee090bf628d84afa0a6eb1f8a001896efef6614ae20609b6eed9ae5665c",
+      "references/WISE16.pdf": "ead04bba0e4f2ff410558c94d9e6fd69505c8ebc28eed4b384b0153c9ba9bd37",
+      "references/tsne.pdf": "582f15985b2d37f1a22c7403a7f685adb805abb41fb69d3a661c44aa9f2efebf",
+      "data/processed/test.jsonl": "e100fcb34a09df91fa1a7002486ac807d5b68803cd1ab9463916845e7f304779",
+      "data/processed/train.jsonl": "b92607018f689cc20bf487434a64eeb50e1c94ae3f7e8cc14c015bbee8f9dcda",
+      "data/processed/validation.jsonl": "bffb3c1c593470a728e4a2df5f75de70ec5d01ceaccf12949920397d8bb2fe57"
+    },
+    "dispositions": {
+      "keep": 211959,
+      "conflict": 6010,
+      "duplicate": 14364,
+      "empty": 3756,
+      "no_word": 69
+    },
+    "n_groups": 211760,
+    "conflicts": 2991,
+    "largest_group": 7
+  }
+}

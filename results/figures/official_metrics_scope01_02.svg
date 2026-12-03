@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="735.59952pt" height="181.19952pt" viewBox="0 0 735.59952 181.19952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T01:42:30.201523</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 181.19952 
+L 735.59952 181.19952 
+L 735.59952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.485469 173.99952 
+L 728.39952 173.99952 
+L 728.39952 66.383228 
+L 33.485469 66.383228 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p9714c7858e)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABskAAAENCAYAAABNfYtQAAAJs0lEQVR4nO3ZsQ0CUQwFwQORcOJojvpoEGLCL+gCBztTgeUX7un6eH43gCH7sfs9MOrzelsAGHO53X0fGLXWsgAAkHWePgAAAAAAAAD+TSQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAAAgRyQDAAAAAABgq/kB/fMKEgMqlM0AAAAASUVORK5CYII=" id="imagea8152e48ab" transform="scale(1 -1) translate(0 -107.6)" x="33.6" y="-66.39952" width="694.8" height="107.6"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="90.540036" y="58.267184" transform="rotate(-22 90.540036 58.267184)">Accuracy</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="206.359044" y="58.267184" transform="rotate(-22 206.359044 58.267184)">Wrong prec.</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="322.178053" y="58.267184" transform="rotate(-22 322.178053 58.267184)">Wrong recall</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="437.997062" y="58.267184" transform="rotate(-22 437.997062 58.267184)">Wrong F1</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="553.81607" y="58.267184" transform="rotate(-22 553.81607 58.267184)">Macro F1</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="669.635079" y="58.267184" transform="rotate(-22 669.635079 58.267184)">Micro F1</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #23313b" x="27.485469" y="123.800261" transform="rotate(-0 27.485469 123.800261)">M14</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="91.394973" y="122.529264" transform="rotate(-0 91.394973 122.529264)">86.7%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="207.213982" y="122.529264" transform="rotate(-0 207.213982 122.529264)">81.5%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="323.03299" y="122.529264" transform="rotate(-0 323.03299 122.529264)">89.6%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="438.851999" y="122.529264" transform="rotate(-0 438.851999 122.529264)">85.3%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="554.671007" y="122.529264" transform="rotate(-0 554.671007 122.529264)">86.6%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="670.490016" y="122.529264" transform="rotate(-0 670.490016 122.529264)">86.7%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="33.485469" y="16.318125" transform="rotate(-0 33.485469 16.318125)">Official test metrics · full</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9714c7858e">
+   <rect x="33.485469" y="66.383228" width="694.914051" height="107.616292"/>
+  </clipPath>
+ </defs>
+</svg>

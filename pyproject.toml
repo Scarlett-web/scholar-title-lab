@@ -1,0 +1,8 @@
+[project]
+name = "scholar-title-lab"
+version = "1.0.0"
+description = "Reproducible experiments on wrongly extracted scholarly titles"
+requires-python = ">=3.13,<3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

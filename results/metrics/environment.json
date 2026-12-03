@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-28T13:56:56.276741+00:00",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.18",
+  "cpu": "Apple M5",
+  "cpu_cores": 10,
+  "logical_cpu_cores": 10,
+  "memory_GiB": 24.0,
+  "graphics": [
+    {
+      "name": "Apple M5",
+      "cores": "10",
+      "metal": "spdisplays_metal4"
+    }
+  ],
+  "torch": "2.15.0",
+  "mps": true,
+  "cuda": false,
+  "free_GiB": 764.1
+}

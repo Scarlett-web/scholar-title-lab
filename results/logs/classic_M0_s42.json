@@ -1,0 +1,13 @@
+{
+  "train_seconds": 0.0022713340003974736,
+  "train_timing": "fit_and_shared_word_vectors",
+  "n_train": 169567,
+  "model_bytes": 311,
+  "load_seconds": 0.03556570899672806,
+  "feature_seconds": 7.029197877272964e-05,
+  "head_seconds": 1.9625003915280104e-05,
+  "infer_seconds": 0.0002964579616673291,
+  "throughput": 3373159.534578977,
+  "prediction_hash": "60a42a92b235bb8bf78aff8d2e20e846da04a0d698bbeaf2dd51f2e848836aed",
+  "freeze_hash": "6c1dd9ecaa19f8edd4ba29ca3705e794d42d8096581ee69a02ef3a18b572b8dc"
+}

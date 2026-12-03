@@ -1,0 +1,427 @@
+{
+  "utc": "2026-11-28T17:41:19.011907+00:00",
+  "experiments": {
+    "classic_M0_s42": {
+      "model_id": "M0",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M0_s42",
+      "files": {
+        "runs/classic_M0_s42/model.joblib": "83cec7bd59f95b2754512641b0161d6fcaf2150538b223be6f399d1a82d37c3a",
+        "runs/classic_M0_s42/meta.json": "c44dd2140e01cdf7abb592e808a19fbd87ecc289381a3fa80f1dab96ff141195"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M1_s42": {
+      "model_id": "M1",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M1_s42",
+      "files": {
+        "runs/classic_M1_s42/model.joblib": "3c9b37835148d6d80c64c983417ba550d20e884c34039964804679f467e70027",
+        "runs/classic_M1_s42/meta.json": "b8cae5a3cc0aed8f9e2401c2e894bb1dbf50c607c010c47b6c1e2e1fd3b81bae"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M2_s42": {
+      "model_id": "M2",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M2_s42",
+      "files": {
+        "runs/classic_M2_s42/model.joblib": "1881d8fe2bcdb0066b7e0e7d13c6248ba3d69514bb270e7191841cb839928187",
+        "runs/classic_M2_s42/meta.json": "6f1957b519a73bbe742523ac287af37f971dca4bfd6cacf69b7968a6657c8afa"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M3_s42": {
+      "model_id": "M3",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M3_s42",
+      "files": {
+        "runs/classic_M3_s42/model.joblib": "d3186a833e06cdf786c1f435be06669be26457dbb4a26b5940d970871d5d90d6",
+        "runs/classic_M3_s42/meta.json": "0a22c205bd6795ef1f212ddf3b9b1a77c1529683e01907ee723705d7bf5ab198"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M4_s42": {
+      "model_id": "M4",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M4_s42",
+      "files": {
+        "runs/classic_M4_s42/model.joblib": "040c37b3824d9b9d7d18f9e896d0eda8b045442f1a556c104d853c9efa0b1486",
+        "runs/classic_M4_s42/meta.json": "a1f92077514de436b6cb12764dfc424d753db662ef9f68421524cc0367cea787"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M5_s42": {
+      "model_id": "M5",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M5_s42",
+      "files": {
+        "runs/classic_M5_s42/model.joblib": "ea3b9cd5a0c9652b3d74100ee6955a2b1eccf21851b486a762f6623cca8398e4",
+        "runs/classic_M5_s42/meta.json": "9eea08e118e6475832b659ffd1085053a84c6dcc2a10db740b831f76f3904311"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M6_s123": {
+      "model_id": "M6",
+      "seed": 123,
+      "family": "classic",
+      "folder": "runs/classic_M6_s123",
+      "files": {
+        "runs/classic_M6_s123/model.joblib": "b785f791700bf8ba36336deeb70a7baebe16aeda81eb0be792d500c1a446a225",
+        "runs/classic_M6_s123/meta.json": "384b89a282581f8bc873e73521ec9ac9fb17e6f8d5039b1f809074bf47c15ca2"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M6_s2026": {
+      "model_id": "M6",
+      "seed": 2026,
+      "family": "classic",
+      "folder": "runs/classic_M6_s2026",
+      "files": {
+        "runs/classic_M6_s2026/model.joblib": "c34feee28eef00429606bae88c0b6ce5169db2f0b0d20908caa1cef8f69ae807",
+        "runs/classic_M6_s2026/meta.json": "c6c3b8a511278a65955785edeba76094cfa6f8da2505e87c9d3a4445aafc50a7"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M6_s42": {
+      "model_id": "M6",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M6_s42",
+      "files": {
+        "runs/classic_M6_s42/model.joblib": "dd27c4e649365b682aeae8cdba291e2b948176dca57404859092f1251f89f73f",
+        "runs/classic_M6_s42/meta.json": "f8185f67e2c7cf5033d915d009b13f519e5adac8949e2a74b9380b3e01686e0f"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M7_s42": {
+      "model_id": "M7",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M7_s42",
+      "files": {
+        "runs/classic_M7_s42/model.joblib": "9c3de5fa5b9e2548f3614c002f88dcb8b9bc4cb9fc49bddf25005d4fa56ce9d3",
+        "runs/classic_M7_s42/meta.json": "46fe06721feb13712ec6c1f645bc105fecc9eeb2c3dc11eacf5cdeb6ff0c076c"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M8_s123": {
+      "model_id": "M8",
+      "seed": 123,
+      "family": "classic",
+      "folder": "runs/classic_M8_s123",
+      "files": {
+        "runs/classic_M8_s123/model.joblib": "acd492571b1792e1013ee3f34471c1b363a03236f525f6c43026054f5b7f8bac",
+        "runs/classic_M8_s123/meta.json": "2af63d74f594ebe9076e12f1c5cc12438e10219f8241c88276048260bf997e11"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M8_s2026": {
+      "model_id": "M8",
+      "seed": 2026,
+      "family": "classic",
+      "folder": "runs/classic_M8_s2026",
+      "files": {
+        "runs/classic_M8_s2026/model.joblib": "cbfe6c016d79205077f50587ef0d68512ed6aa2bc43836a0fe319053509cf10d",
+        "runs/classic_M8_s2026/meta.json": "fa4167585beb6ef7ade247c9ffbc16c32f5ab9e74bbc1632b623f0878f3122d5"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_M8_s42": {
+      "model_id": "M8",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_M8_s42",
+      "files": {
+        "runs/classic_M8_s42/model.joblib": "e8d0fb0b74f4c6dab72ae2adb31f3d2227b66af135b472b619987a90f05e7f75",
+        "runs/classic_M8_s42/meta.json": "8f3e19f19d181e0e7f30096ebb776831e172b2889c7346853bceead7bf1c8b2b"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_format_only_s42": {
+      "model_id": "format_only",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_format_only_s42",
+      "files": {
+        "runs/classic_format_only_s42/model.joblib": "06bfda975e719e606dad828a5ef1b1bd810b3ed4dc08d320c38b367cb4a58d55",
+        "runs/classic_format_only_s42/meta.json": "0ef37be802b52e75676412ca04d9ef6cd1900f1cc1706ccb0d9307c38eb4e9c8"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_max_s42": {
+      "model_id": "max",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_max_s42",
+      "files": {
+        "runs/classic_max_s42/model.joblib": "aeb9ba8ee2a23875b3adb33d00b5a44fdcdf35cff6e88153dcaa10a8637fdf42",
+        "runs/classic_max_s42/meta.json": "f2b5c91c169e87c34f4498683d5158465558095e540022a2db4d78f5af485998"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_min_s42": {
+      "model_id": "min",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_min_s42",
+      "files": {
+        "runs/classic_min_s42/model.joblib": "0c02012d029a0b85a0ce9bd9299cf869a26629929dd5801a989bbcf131c429a7",
+        "runs/classic_min_s42/meta.json": "3aa1c4b01dbe0a48fe74ad9e446a808ba87d81ac8df9cfec291d45380bc0e881"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_multi_format_s42": {
+      "model_id": "multi_format",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_multi_format_s42",
+      "files": {
+        "runs/classic_multi_format_s42/model.joblib": "01c87f3203d80a9621ceaafa5307b5f20d888d6d57fc4d1fe433f4885a1ca293",
+        "runs/classic_multi_format_s42/meta.json": "373b1475a429e25236c5c0ec78da0ab7d9042e3bd52682b2b399d0acf8a4e777"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "classic_multi_weighted_s42": {
+      "model_id": "multi_weighted",
+      "seed": 42,
+      "family": "classic",
+      "folder": "runs/classic_multi_weighted_s42",
+      "files": {
+        "runs/classic_multi_weighted_s42/model.joblib": "a4ab4d253d2c8bd9370dc1d7d31ba34a0478e6815b427ee1b181f5809f681d2c",
+        "runs/classic_multi_weighted_s42/meta.json": "7eba8fbcdb617b2c48b00ddaf918213f8af2edbf3f7931953fd5c7274061e05a"
+      },
+      "threshold": 0,
+      "wrong_on_tie": false
+    },
+    "deep_M10_s42": {
+      "model_id": "M10",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M10/42",
+      "files": {
+        "runs/M10/42/config.json": "bd923258af4b24f3bce9746ad4b5ccf098bcfb86551b8bb3cf42177c83c49258",
+        "runs/M10/42/best.json": "f9e3188448e3506a884b8949c7abee1eab79c19eb19feb007b333994f0b04b3b",
+        "runs/M10/42/completion.json": "8dbd75ed015e3fdde5715b5a9fa0b59f00f493ffaf0ba3582f76616b7d905f0f",
+        "runs/M10/42/history.json": "d4a884c218def3578efa73a5e59ea0c52a287d75fef4b6fe671031c6d00b8a55",
+        "runs/M10/42/svm.joblib": "7a3d2bab6067376a8489569435d2d374484bcabeb7805b65fad35f0fa5bc676c"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M11_s42": {
+      "model_id": "M11",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M11/42",
+      "files": {
+        "runs/M11/42/config.json": "f07c220da22427b1a9013381062aec5a1bb0554b468c7a073224649e2d023f57",
+        "runs/M11/42/best.json": "ab810a4aa5f8109acf0c26da5a3c0620ea8fd3a5a1bf56b2a6b4f02c93e454ed",
+        "runs/M11/42/completion.json": "ea5d16c4bebb1343c880987a40cf571dd0f9e2ba6b4987f5c93e33f14da3e3dc",
+        "runs/M11/42/history.json": "b5c30b83dec318d7680baa706f0bb3bc295ac0971e97c6ed692a5adcf58a3d1d",
+        "runs/M11/42/best.pt": "1e478b0805d4e60e12f23b6cbf03a5870146db8fe8621b150eb18691cc8c475e",
+        "runs/M11/42/structure.joblib": "0171886e6f46e4a1274400a3a2f6af73ebc1f48e3dfa87a250ef19069d54f603"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M12_s42": {
+      "model_id": "M12",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M12/42",
+      "files": {
+        "runs/M12/42/config.json": "e38f9fccf0f4469094d50ebfa34b76ea44ca9d5fe3e0a6de44936464f65e7328",
+        "runs/M12/42/best.json": "d97f4a885003885ff95c31b5b71b56515be556929ebb3b8b61ee428f6d6c9813",
+        "runs/M12/42/completion.json": "a216b169f1e96f9e3c099a566c1b142591e5c0e07e445ce6051fdda181c04100",
+        "runs/M12/42/history.json": "3afc2333af3e7cb61d83734658bef227fe9879695e10df6ac05d9e58740456b6",
+        "runs/M12/42/svm.joblib": "da84a143fd7bba3d7a29a08caf2fc46935a2707df25d184e02eddb14f999ed3c"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M13_s42": {
+      "model_id": "M13",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M13/42",
+      "files": {
+        "runs/M13/42/config.json": "b197b0a974a1026e01d75cc7f2ae6e10275362feafcfd78a980f141f1ca11c89",
+        "runs/M13/42/best.json": "be16f73f4abcf09ccc892599184501a3ebc508ca896b4169db516034bf4bc469",
+        "runs/M13/42/completion.json": "077209bebe7f5f395cbe2f3254fa58c65c67ad19cc4cd3a433fbb55762729d80",
+        "runs/M13/42/history.json": "2dbf7a95dbf569d09e007c59dadb3c72af793e7c0c4352759d58361fbbc30b02",
+        "runs/M13/42/best.pt": "cebd8441f21e2d726984b6c464c0a9cac183ff2e72f5b942881ddab69f12448f",
+        "runs/M13/42/structure.joblib": "0171886e6f46e4a1274400a3a2f6af73ebc1f48e3dfa87a250ef19069d54f603"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M14_s42": {
+      "model_id": "M14",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M14/42",
+      "files": {
+        "runs/M14/42/config.json": "6b1034c2c1b3deea8571924946afaa61555106645ee4f2ca5cdfa610193b5030",
+        "runs/M14/42/best.json": "055eb8e494b942e448254ca72bd9fb3779d3b89bd50a5364f6678bb7a883f88d",
+        "runs/M14/42/completion.json": "c704bc2c1855ec9359667bcda4c4f30df4730456cf37a6d6767a393e1bd02633",
+        "runs/M14/42/history.json": "76bbd0f054c4a991d194d65fdacb2e3e0aa0e3e04f6c1a9518800e7f8017b23e",
+        "runs/M14/42/best.pt": "fa69aaaa4bd8a2fe9c2ec0b7cbe52f1be7214109068cf461723eec2a1d2bd934",
+        "runs/M14/42/structure.joblib": "0171886e6f46e4a1274400a3a2f6af73ebc1f48e3dfa87a250ef19069d54f603"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M14-frozen_s42": {
+      "model_id": "M14-frozen",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M14-frozen/42",
+      "files": {
+        "runs/M14-frozen/42/config.json": "ff0eb2548363267fdfa08f0d6d5eab9b4762c883bf29f0d841dcd7f3abc4cbb5",
+        "runs/M14-frozen/42/best.json": "c423a75f34787f6463016473114b4bf5251b6046d5fcd734483e837d89ee04f6",
+        "runs/M14-frozen/42/completion.json": "4ee1ad97c4fcb3a0c8687b70f322d9aa0838d7572fad953554c0b5ef0659c9cb",
+        "runs/M14-frozen/42/history.json": "8c103b2dcb73acd38ab43109b35ee9066e9cbd7c812427be4c93313bb588c5d2",
+        "runs/M14-frozen/42/best.pt": "62d8968655802c4762c4cca50c6b4bd04f13f8d29b428a9aa4f9b060b326a478",
+        "runs/M14-frozen/42/structure.joblib": "0171886e6f46e4a1274400a3a2f6af73ebc1f48e3dfa87a250ef19069d54f603"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M14-no-structure_s42": {
+      "model_id": "M14-no-structure",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M14-no-structure/42",
+      "files": {
+        "runs/M14-no-structure/42/config.json": "6060e087fd161ae92e6b16556c4b822bb8d09407981dde93963ac0d9b89f3315",
+        "runs/M14-no-structure/42/best.json": "0ea2238cc89a222843321c96b4ef0dac5642c54cb1b958c321206dcc0a37dd95",
+        "runs/M14-no-structure/42/completion.json": "7d523fa5659b355a7d27b53bcd7de54d3248e40324b48cd21270c62824371f7b",
+        "runs/M14-no-structure/42/history.json": "49da545ff6eb58b45e8c1590c8af4f6b15406ab52d06479dca925e635ddeb313",
+        "runs/M14-no-structure/42/best.pt": "ffa11dd2d99745e7109dd848480520cc9d1b3fce3fc21276117316429f43af90",
+        "runs/M14-no-structure/42/structure.joblib": "0171886e6f46e4a1274400a3a2f6af73ebc1f48e3dfa87a250ef19069d54f603"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    },
+    "deep_M9_s42": {
+      "model_id": "M9",
+      "seed": 42,
+      "family": "deep",
+      "folder": "runs/M9/42",
+      "files": {
+        "runs/M9/42/config.json": "fe7144ab31929eabdd220e9f4d1e66aa74d56c08cb56f3566cd827a2df6f363d",
+        "runs/M9/42/best.json": "3c3442838ead39c4fca70eb32694d19523724f091a3a1a623cd9e0bcd8d61564",
+        "runs/M9/42/completion.json": "3a99237510771420e5317ccb93814dbddd1c30ab7942d63c7b03f8cce24a5ec1",
+        "runs/M9/42/history.json": "aa0c6e4778204362e78eb2ab3b28d168f209a06a2a145a034382aa3112edfb17",
+        "runs/M9/42/svm.joblib": "b9504606915a3260e9e11b5cef590f3e12d8bafb8ec97a50c67ffa014ebb00cd"
+      },
+      "threshold": 0,
+      "wrong_on_tie": true
+    }
+  },
+  "data": {
+    "version": "gb18030-group-v1",
+    "seed": 42,
+    "hashes": {
+      "raw/testSet-1000.xlsx": "ea2464769ea1382c2a6076c7cc577e5a00c4533cc1402d9c81d0bf5d37071db1",
+      "raw/positive_trainingSet": "77ecd18f803f61e597f746e52b4498da9e4e397ec680a9c6c9ff0fbf951b0cc0",
+      "raw/negative_trainingSet": "f6fd006e85b5d2fd8dcd3b22834330d5882a5c0f6cbfff68f5f13e6302516fb5",
+      "references/w2vexp.pdf": "06abfee090bf628d84afa0a6eb1f8a001896efef6614ae20609b6eed9ae5665c",
+      "references/WISE16.pdf": "ead04bba0e4f2ff410558c94d9e6fd69505c8ebc28eed4b384b0153c9ba9bd37",
+      "references/tsne.pdf": "582f15985b2d37f1a22c7403a7f685adb805abb41fb69d3a661c44aa9f2efebf",
+      "data/processed/test.jsonl": "e100fcb34a09df91fa1a7002486ac807d5b68803cd1ab9463916845e7f304779",
+      "data/processed/train.jsonl": "b92607018f689cc20bf487434a64eeb50e1c94ae3f7e8cc14c015bbee8f9dcda",
+      "data/processed/validation.jsonl": "bffb3c1c593470a728e4a2df5f75de70ec5d01ceaccf12949920397d8bb2fe57"
+    },
+    "dispositions": {
+      "keep": 211959,
+      "conflict": 6010,
+      "duplicate": 14364,
+      "empty": 3756,
+      "no_word": 69
+    },
+    "n_groups": 211760,
+    "conflicts": 2991,
+    "largest_group": 7
+  },
+  "code": {
+    "scholar_title/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scholar_title/analysis.py": "faad8bca6a01909600c18ae78b8faab0fe53a9051903b63ba22a8fc858b88aea",
+    "scholar_title/classic.py": "c8714cba615f553e726fb6f95c0d1fce31f66f847f00e6207c90a1489e6ecbb5",
+    "scholar_title/data.py": "9d7a4abbfa23cad4094dbf6c3d5d74fae87a208cfc1abe692b5255022dd7598b",
+    "scholar_title/decision.py": "9451a6851c179d4db63b3079d234f75a45b5f3e9b65aa69ca51d7130c3649f12",
+    "scholar_title/deep.py": "21bb6fd121d23e8a2414c0a9470bad675a259046f8bb648dfbcedb0594545de1",
+    "scholar_title/embeddings.py": "913792dfb3f84bfbbf7ad4f1c0d5d6f0fa7549690a438673a335372238066266",
+    "scholar_title/evaluation.py": "267acbbeeda586ac5a9d3743d1740eebfbba770c3f401262c0ca0b1008f52366",
+    "scholar_title/figures.py": "1f2981bb545945f3d862cd9e75a2bfa01231cc9f4ebb27dda8ceacd414f419d2",
+    "scholar_title/official.py": "d8d6ea5478a69539e5bed17603b40a1139dc3a292ad795006d50dc1bccb9f3cc",
+    "scholar_title/registry.py": "23767d036f1b283b029b320eda363890d7b61f211f52490f0b86c8ebeac19978",
+    "scholar_title/structure.py": "956e4e8017f80f11a8e4384df26ff867e20138f8fd02c93520e3af8b78b715f6"
+  },
+  "pretrained": {
+    "cache/models/bert/model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+    "cache/models/bert/tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "cache/models/bert/source.json": "e146742350aa3888e65c76169700b43195bfb83f5718483021f90b5e1b7c80a7",
+    "cache/models/bert/config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "cache/models/bert/tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "cache/models/bert/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "cache/models/scibert/source.json": "25f4be7de6abfdc6b08cacb8dc1174de1adce18f252d2619db545c9a96014fe7",
+    "cache/models/scibert/config.json": "488e7dbd68e27a38337ecb16358810da6df4226ac3b8880a0fde44bfdc37ccf0",
+    "cache/models/scibert/vocab.txt": "f0a650346e51ede8996710f79ba65d83fdb8da05b159f17037b74ba4e3a36c6f",
+    "cache/models/scibert/pytorch_model.bin": "e492944d88ac97dee6baa547671d3c526a3d067676883efb058311f4e5882e1a"
+  },
+  "endpoint": "wrong_f1",
+  "ranking": "2/pi * atan(raw class-1 margin); empty is 1",
+  "comparisons": [
+    [
+      "M2",
+      "M3"
+    ],
+    [
+      "M6",
+      "M8"
+    ],
+    [
+      "M9",
+      "M10"
+    ],
+    [
+      "M10",
+      "M11"
+    ],
+    [
+      "M11",
+      "M13"
+    ],
+    [
+      "M11",
+      "M14"
+    ]
+  ],
+  "bootstrap_reps": 2000,
+  "statistics": "Paired stratified percentile bootstrap B=2000; exact two-sided McNemar with Holm on six primary pairs."
+}

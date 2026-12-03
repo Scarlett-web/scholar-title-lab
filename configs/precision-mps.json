@@ -1,0 +1,22 @@
+{
+  "chosen": "bfloat16",
+  "batch": 32,
+  "tokenize_seconds": 0.0030865409644320607,
+  "padded_length": 36,
+  "measurements": {
+    "float32": {
+      "seconds": 0.5142673955124337,
+      "loss": 0.7096673846244812,
+      "gradient_cosine": 1.0002957582473755,
+      "allocated_driver_MiB": 2071.0,
+      "examples_per_second": 62.22443864658015
+    },
+    "bfloat16": {
+      "seconds": 0.15405943800578825,
+      "loss": 0.7101029753684998,
+      "gradient_cosine": 1.000166893005371,
+      "allocated_driver_MiB": 2071.984375,
+      "examples_per_second": 207.71203903001197
+    }
+  }
+}

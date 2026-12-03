@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="454.79952pt" height="181.19952pt" viewBox="0 0 454.79952 181.19952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T01:42:30.381106</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 181.19952 
+L 454.79952 181.19952 
+L 454.79952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.485469 173.99952 
+L 447.59952 173.99952 
+L 447.59952 69.035062 
+L 33.485469 69.035062 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p6cdbb7e268)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAABAsAAAEGCAYAAAADnBzOAAAGTklEQVR4nO3asQ2AMBAEQQMJdVEcbYOEEzZwBzPJ5x+ubjuv+xkAAPvhBwDAZ58HAAAAYBILAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAgBALAAAAALEAAAAAWLMsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAEIsAAAAAMQCAAAAYM2yAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAAAixAAAAABh/LzinA+CTKMEpAAAAAElFTkSuQmCC" id="imageb40240464a" transform="scale(1 -1) translate(0 -104.8)" x="33.6" y="-69.19952" width="414" height="104.8"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="136.159044" y="60.919018" transform="rotate(-22 136.159044 60.919018)">ROC AUC</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="343.21607" y="60.919018" transform="rotate(-22 343.21607 60.919018)">Avg. precision</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #23313b" x="27.485469" y="125.126178" transform="rotate(-0 27.485469 125.126178)">M14</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="137.013982" y="123.855182" transform="rotate(-0 137.013982 123.855182)">92.9%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="344.071007" y="123.855182" transform="rotate(-0 344.071007 123.855182)">92.1%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #23313b" x="33.485469" y="16.318125" transform="rotate(-0 33.485469 16.318125)">Official ranking metrics · full</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6cdbb7e268">
+   <rect x="33.485469" y="69.035062" width="414.114051" height="104.964458"/>
+  </clipPath>
+ </defs>
+</svg>
